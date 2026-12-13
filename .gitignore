@@ -33,3 +33,6 @@ Thumbs.db
 
 # Generated ChromaDB databases
 data/*_db/
+
+# Local database backups
+backups/

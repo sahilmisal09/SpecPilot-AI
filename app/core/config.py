@@ -11,6 +11,7 @@ class Settings(BaseSettings):
     JWT_SECRET_KEY: SecretStr | None = None
     JWT_ALGORITHM: str = 'HS256'
     ACCESS_TOKEN_EXPIRE_MINUTES: int = 30
+    VECTOR_STORE_BACKEND: str = "chroma"
 
     model_config = SettingsConfigDict(
         env_file=".env",

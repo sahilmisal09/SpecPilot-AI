@@ -12,6 +12,7 @@ from app.rag.context_builder import RAGContextBuilder
 from app.retrieval.retriever import Retriever
 from app.services.rag_service import RAGService
 from app.vectorstore.chroma_store import ChromaVectorStore
+from app.vectorstore.postgres_store import PostgresVectorStore
 
 
 @dataclass
@@ -47,10 +48,16 @@ def create_application_components(
         embedding_generator = EmbeddingGenerator()
 
     if vector_store is None:
-        vector_store = ChromaVectorStore(
-            persist_dir=persist_dir,
-            collection_name=collection_name,
-        )
+        backend = settings.VECTOR_STORE_BACKEND.strip().lower()
+        if backend == "chroma":
+            vector_store = ChromaVectorStore(
+                persist_dir=persist_dir,
+                collection_name=collection_name,
+            )
+        elif backend == "postgres":
+            vector_store = PostgresVectorStore(dimensions=384)
+        else:
+            raise ValueError("Unsupported VECTOR_STORE_BACKEND: " + backend)
 
     documents = []
     ids = []
