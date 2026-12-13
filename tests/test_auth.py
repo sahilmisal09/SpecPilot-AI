@@ -1,4 +1,5 @@
 import uuid
+from contextlib import asynccontextmanager
 from datetime import timedelta
 
 import pytest
@@ -8,6 +9,14 @@ from app.main import app
 from app.core.security import create_access_token
 from app.database.connection import SessionLocal
 from app.database.models import User
+
+
+@asynccontextmanager
+async def isolated_lifespan(application):
+    yield
+
+
+app.router.lifespan_context = isolated_lifespan
 
 
 @pytest.fixture
