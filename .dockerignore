@@ -1,20 +1,31 @@
-﻿venv/
-.venv/
-__pycache__/
-*.py[cod]
-.pytest_cache/
-.coverage
-htmlcov/
-.git/
-.github/
+# Secrets and environment files
 .env
 .env.*
 !.env.example
+
+# Python environments and caches
+venv/
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+
+# Git and IDE
+.git/
 .vscode/
 .idea/
-*.log
+
+# Local data and backups
 data/chroma_db/
-data/test_chroma_db/
-data/test_retrieval_db/
+data/*_db/
 data/uploads/
+backups/
+*.db
+
+# Streamlit secrets
 .streamlit/secrets.toml
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
