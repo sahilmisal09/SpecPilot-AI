@@ -2,6 +2,10 @@
 
 ### AI-Powered API Documentation & Developer Assistant
 
+### 🚀 Live Demo
+
+[Open SpecPilot AI](https://specpilot-ai-mm3gxoixbzgbnvlawoygtq.streamlit.app/)
+
 SpecPilot AI is an AI-powered developer assistant that helps developers understand API specifications, explore endpoints, search API documentation, and get programming assistance through a conversational interface.
 
 Upload and work with API documentation using an AI-assisted workflow powered by Retrieval-Augmented Generation (RAG) and intelligent agents.
