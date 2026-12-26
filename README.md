@@ -205,9 +205,9 @@ alembic upgrade head
 uvicorn app.main:app --reload
 ```
 
-Backend: http://localhost:8000
+Backend (local): `http://localhost:8000`
 
-Interactive API documentation: http://localhost:8000/docs
+Interactive API documentation (local): `http://localhost:8000/docs`
 
 ### 7. Start the Streamlit frontend
 
@@ -217,7 +217,7 @@ Open another terminal, activate the virtual environment, and run:
 streamlit run frontend/app.py
 ```
 
-Frontend: http://localhost:8501
+Frontend (local): `http://localhost:8501`
 
 ## ☁️ Deployment
 
@@ -262,9 +262,7 @@ The frontend communicates with the deployed backend through the
 
 Authentication and additional application routes are available through the API documentation.
 
-Explore all available routes at:
-
-http://localhost:8000/docs
+Explore all available routes in the local Swagger UI at `http://localhost:8000/docs` when the backend is running.
 
 ## 🧪 Testing
 
