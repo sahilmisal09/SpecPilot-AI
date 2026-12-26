@@ -2,9 +2,14 @@
 
 ### AI-Powered API Documentation & Developer Assistant
 
-### 🚀 Live Demo
+## 🚀 Live Application
 
-[Open SpecPilot AI](https://specpilot-ai-mm3gxoixbzgbnvlawoygtq.streamlit.app/)
+| Component | Live URL |
+|---|---|
+| Frontend Application | [Launch SpecPilot AI](https://specpilot-ai-mm3gxoixbzgbnvlawoygtq.streamlit.app/) |
+| Backend API | [Open Backend](https://specpilot-ai-backend.onrender.com) |
+| API Health Check | [Check Backend Status](https://specpilot-ai-backend.onrender.com/health) |
+| Interactive API Documentation | [Swagger UI](https://specpilot-ai-backend.onrender.com/docs) |
 
 SpecPilot AI is an AI-powered developer assistant that helps developers understand API specifications, explore endpoints, search API documentation, and get programming assistance through a conversational interface.
 
@@ -223,16 +228,21 @@ SpecPilot AI supports separate backend and frontend deployments.
 - Database: Neon PostgreSQL
 - Containerization: Docker
 
-Backend deployment is currently undergoing verification.
+Backend is deployed on Render and uses Neon PostgreSQL with pgvector.
+
+Live Backend: https://specpilot-ai-backend.onrender.com
 
 ### Frontend
-The Streamlit frontend can be deployed separately using Streamlit Community Cloud.
+The Streamlit frontend is deployed on Streamlit Community Cloud.
 
-Configure this secret in the frontend deployment:
+Live Frontend: https://specpilot-ai-mm3gxoixbzgbnvlawoygtq.streamlit.app/
 
-BACKEND_API_URL = "your_deployed_backend_url"
+The frontend communicates with the deployed backend through the
+`BACKEND_API_URL` configuration.
 
-Replace the placeholder with the verified backend URL before deployment.
+### Production API Links
+- API Documentation: https://specpilot-ai-backend.onrender.com/docs
+- Health Check: https://specpilot-ai-backend.onrender.com/health
 
 ### Local Development
 - API Documentation: `http://localhost:8000/docs`
